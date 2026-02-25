@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+assets/fonts/Inter-4.0.zip
+inter_font/
+*.png
+!assets/surgeon/*.png
+!assets/trader/*.png
+!assets/fonts/*.ttf
+ml/models/*.pkl
+.env
+venv/
+ENV/
